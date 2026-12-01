@@ -1,5 +1,15 @@
 # Format an array to a string including newlines
 
+vm⇐{
+  inst ⇐ (⊏/¨1⊸↓)'0'-˜⟨                                                 # For each instruction, number of:
+    "11411311121111111315114131131111=111"                                  # Codes until next opcode
+    "111000111100000000002221100000000111"                                  # Arguments
+    "000111////23232303230000011022232111"                                  # Stack values consumed
+    "111000111111111101111111101101111111"                                  # Stack values output
+    "000000000011111101010000000000010000"                                  # Position determiner
+    ⟩
+}
+
 code⇐{
   all   ⇐ @+9600+↕32                                                        # "▀▁▂▃▄▅▆▇█▉▊▋▌▍▎▏▐░▒▓▔▕▖▗▘▙▚▛▜▝▞▟"
   lower ⇐ @+9600+1+↕8                                                       # "▁▂▃▄▅▆▇█"  ⅛ → full height (bars, sparklines)
